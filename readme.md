@@ -2,7 +2,7 @@
 
 This repository is part of [*ImmersionKit*](https://github.com/UnexpectedTiramisu/immersionkit), a collection of tools to aid language learning through KOReader and Anki.
 
-Convert Yomitan frequency dictionaries into a SQLite database for the
+This tools converts [Yomitan](https://github.com/yomidevs/yomitan) frequency dictionaries into a SQLite database for the
 [KOReader Dictionary Meta Plugin (ImmersionKit)](https://github.com/UnexpectedTiramisu/immersionkit-koreader-dictionary-meta-information).
 
 ## Overview
@@ -12,10 +12,10 @@ in [`database/schema.sql`](database/schema.sql).
 
 The generated database contains:
 
-- Frequency sources.
-- Headwords.
-- Optional readings, primarily for Japanese.
-- Numeric frequency values for each source, headword, and reading combination.
+- Frequency sources
+- Headwords
+- Optional readings, primarily for Japanese
+- Numeric frequency values for each source, headword, and reading combination
 
 For non-Japanese dictionaries, `reading` can either be left empty or removed
 from the schema. In that case, configure the corresponding KOReader plugin to
@@ -25,12 +25,13 @@ query by headword only.
 
 This repository does not include Yomitan dictionary source files.
 
-To build a Japanese frequency database, provide Yomitan-importable dictionary
-files such as:
+As an example, to build a Japanese frequency database, you must provide Yomitan-importable dictionary
+files such as
 
-- BCCWJ frequency information.
-- JPDB v2 frequency information.
-- WaniKani level information for words taught by WaniKani.
+- BCCWJ frequency information
+- JPDB v2 frequency information
+
+in `yomitan-frequency-sources`.
 
 The source dictionaries used for the creation of the sample `yomitan_freq.db` can be downloaded from
 [`Kuuuube/yomitan-dictionaries`](https://github.com/Kuuuube/yomitan-dictionaries).
@@ -41,7 +42,7 @@ The generated sample database is available at:
 output/yomitan_freq.db
 ```
 
-You can use this file as-is with the KOReader Dictionary Meta Plugin.
+You can use this file as-is with the [KOReader Dictionary Meta Plugin](https://github.com/UnexpectedTiramisu/immersionkit-koreader-dictionary-meta-information).
 
 ## Usage
 
@@ -85,7 +86,7 @@ Source data references:
   BCCWJ page states that the word list is available to the public and free for
   research or educational use.
 - JPDB frequency data is based on data from [jpdb.io](https://jpdb.io/).
-- WaniKani level data is available through the upstream Yomitan dictionary files. It was built using the official WaniKani API and ONLY contains WaniKani levels, no other information from WaniKani.
+- WaniKani level data was included using the official WaniKani API. ONLY level information is included in the database, and no implementation is given in this repository to pull information for WaniKani.
 
 ## Motivation
 
