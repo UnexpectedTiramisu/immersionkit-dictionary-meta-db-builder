@@ -1,7 +1,9 @@
 # Yomitan Frequency Dictionary Converter
 
+This repository is part of [*ImmersionKit*](https://github.com/UnexpectedTiramisu/immersionkit), a collection of tools to aid language learning through KOReader and Anki.
+
 Convert Yomitan frequency dictionaries into a SQLite database for the
-KOReader Dictionary Meta Plugin.
+[KOReader Dictionary Meta Plugin (ImmersionKit)](https://github.com/UnexpectedTiramisu/immersionkit-koreader-dictionary-meta-information).
 
 ## Overview
 
@@ -83,12 +85,12 @@ Source data references:
   BCCWJ page states that the word list is available to the public and free for
   research or educational use.
 - JPDB frequency data is based on data from [jpdb.io](https://jpdb.io/).
-- WaniKani level data is available through the upstream Yomitan dictionary files.
+- WaniKani level data is available through the upstream Yomitan dictionary files. It was built using the official WaniKani API and ONLY contains WaniKani levels, no other information from WaniKani.
 
 ## Motivation
 
 This repository prepares a standalone frequency database for KOReader's
-dictionary popup. Keeping frequency data separate from dictionary content allows:
+dictionary popup. Keeping frequency data separate from dictionary content allows
 
 - Multiple KOReader dictionaries to share the same frequency data.
 - A single dictionary to be paired with different frequency databases.
