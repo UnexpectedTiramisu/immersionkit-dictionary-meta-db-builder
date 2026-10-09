@@ -5,6 +5,12 @@ This repository is part of [*ImmersionKit*](https://github.com/UnexpectedTiramis
 This tools converts [Yomitan](https://github.com/yomidevs/yomitan) frequency dictionaries into a SQLite database for the
 [KOReader Dictionary Meta Plugin (ImmersionKit)](https://github.com/UnexpectedTiramisu/immersionkit-koreader-dictionary-meta-information).
 
+## Download
+You can download the Japanese frequency database built from BCCWJ, JPDB and WaniKani level information
+[from this repository's releases.](https://github.com/UnexpectedTiramisu/immersionkit-dictionary-meta-db-builder/releases/latest)
+
+It is ready for use with the companion plugin, [KOReader Dictionary Meta Plugin](https://github.com/UnexpectedTiramisu/immersionkit-koreader-dictionary-meta-information).
+
 ## Overview
 
 This tool transforms Yomitan frequency dictionaries into the SQL format defined
